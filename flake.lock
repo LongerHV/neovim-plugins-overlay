@@ -67,11 +67,11 @@
     "copilot-lua": {
       "flake": false,
       "locked": {
-        "lastModified": 1795359614,
-        "narHash": "sha256-yw3KrsbRPtdoaCZ6SUEjaKR5uo3f8gvDv22lqNmPCSs=",
+        "lastModified": 1795702197,
+        "narHash": "sha256-nHoURCjFVs2Y7uWJaXvuXzCOw9hxYuH1E0lR3zwbo+Q=",
         "owner": "zbirenbaum",
         "repo": "copilot.lua",
-        "rev": "d1570ddc00fc4fc4caf7422803805ee22cca14ff",
+        "rev": "59403aefb11f2522217ac3926c9f262a2cf789d8",
         "type": "github"
       },
       "original": {
@@ -316,11 +316,11 @@
     "schemastore": {
       "flake": false,
       "locked": {
-        "lastModified": 1795669239,
-        "narHash": "sha256-fugV8ZtXbN/fSekdWJWxIVtGVDkiPNzQgnJSa6bjuXg=",
+        "lastModified": 1795741258,
+        "narHash": "sha256-I+o7j1wogEF1BhnW4w2ytYwW0695kO0XQN2FWdfsx8Y=",
         "owner": "b0o",
         "repo": "SchemaStore.nvim",
-        "rev": "c01d3d7026af6347b03b05dc5972c072a7ed37af",
+        "rev": "56b010e943cce0ddd13fa062f447e66e072a6b16",
         "type": "github"
       },
       "original": {
