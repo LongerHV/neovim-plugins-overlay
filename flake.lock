@@ -316,11 +316,11 @@
     "schemastore": {
       "flake": false,
       "locked": {
-        "lastModified": 1795798831,
-        "narHash": "sha256-ehypWunOT9bbPu73Nk8v+Gf5GsPpgrzbvryfxkrohrE=",
+        "lastModified": 1795917660,
+        "narHash": "sha256-6cQ0f4OjKZkQpbbXE8I8DOOMwSy8nisRnho3O90VyyI=",
         "owner": "b0o",
         "repo": "SchemaStore.nvim",
-        "rev": "6ad680dc81c58ae141c4e7533164ca54d65db2a0",
+        "rev": "b3025386000bbaacb3d63565011f33e726084116",
         "type": "github"
       },
       "original": {
