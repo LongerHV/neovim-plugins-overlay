@@ -115,11 +115,11 @@
     "gitsigns": {
       "flake": false,
       "locked": {
-        "lastModified": 1795623464,
-        "narHash": "sha256-tdGW+llx0ZpYWgf0wJANdT3qKeiCMWO03+REny67dKM=",
+        "lastModified": 1796049865,
+        "narHash": "sha256-jnfmrvtxXDeDoyGbFUILEyD4suhCA5MHRXLNhYAQAGs=",
         "owner": "lewis6991",
         "repo": "gitsigns.nvim",
-        "rev": "166c03131e6a3528f692dd89f37668d991f17baa",
+        "rev": "8ea60d7e3a4379bc1700231d4e5c8869175a6967",
         "type": "github"
       },
       "original": {
@@ -179,11 +179,11 @@
     "mini": {
       "flake": false,
       "locked": {
-        "lastModified": 1795789735,
-        "narHash": "sha256-LxtJzGNB7jN03GyUjs/7PVx1umjqB/CD+gSbFs5npZo=",
+        "lastModified": 1796127708,
+        "narHash": "sha256-yKNILuNHztOEDVGUbHqnBuyWfX5UgrYJcSJS23Q3dIs=",
         "owner": "echasnovski",
         "repo": "mini.nvim",
-        "rev": "39334e0f4dec24ef159945067e222318392a65c5",
+        "rev": "e20f228837f8c18e5df54305f801d85f18142b73",
         "type": "github"
       },
       "original": {
@@ -227,11 +227,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1795643537,
-        "narHash": "sha256-LfBjsXCsgd76Ey6327+mfHMFch1Olmo1fCJN/YFoFys=",
+        "lastModified": 1796122528,
+        "narHash": "sha256-k6Xr/QqGWI0Ibe5vCSzj1Brvhn+g+EDwKuRTr8QT5ug=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "76f4cafc49677a34dc8ad8142b773d78ab4a041e",
+        "rev": "588dd9e8b239e67d5bbf91eaeb112d6d77c74ace",
         "type": "github"
       },
       "original": {
@@ -316,11 +316,11 @@
     "schemastore": {
       "flake": false,
       "locked": {
-        "lastModified": 1795917660,
-        "narHash": "sha256-6cQ0f4OjKZkQpbbXE8I8DOOMwSy8nisRnho3O90VyyI=",
+        "lastModified": 1796079636,
+        "narHash": "sha256-UxwIt9V5MI9fBklKy6r6xmgv6GfdDTWgTelJ/QtftUo=",
         "owner": "b0o",
         "repo": "SchemaStore.nvim",
-        "rev": "b3025386000bbaacb3d63565011f33e726084116",
+        "rev": "e533fc80d4c206788935344f572f4db40846fad7",
         "type": "github"
       },
       "original": {
