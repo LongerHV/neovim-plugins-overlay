@@ -83,11 +83,11 @@
     "devicons": {
       "flake": false,
       "locked": {
-        "lastModified": 1796338544,
-        "narHash": "sha256-Pc6jvaRPp5D3f9ZoY4u/O917wyShmzVsL+dyUmGGs9A=",
+        "lastModified": 1796689775,
+        "narHash": "sha256-CqxISTy1gsc90HgHpPxqBJBCwPTNnDjd6B9OZ9p2JLk=",
         "owner": "nvim-tree",
         "repo": "nvim-web-devicons",
-        "rev": "55ded669f2adc8bbf486a2f1a4c27e25d67f0e5e",
+        "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
         "type": "github"
       },
       "original": {
@@ -115,11 +115,11 @@
     "gitsigns": {
       "flake": false,
       "locked": {
-        "lastModified": 1796386890,
-        "narHash": "sha256-rhip0EIhNV4dsq24hEkEV7K45Qorcx6fGjtv1J3SnUg=",
+        "lastModified": 1796666463,
+        "narHash": "sha256-SYfm0JcxVGybJdsxtPjDbqoS2MX0n/dFZcvdoDs0Ztk=",
         "owner": "lewis6991",
         "repo": "gitsigns.nvim",
-        "rev": "3a807e2df9b8cf65997d49d41842d6229b484eed",
+        "rev": "43522561d6c6db677c3fc45c875c9680247eee61",
         "type": "github"
       },
       "original": {
