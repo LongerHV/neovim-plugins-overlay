@@ -83,11 +83,11 @@
     "devicons": {
       "flake": false,
       "locked": {
-        "lastModified": 1796689775,
-        "narHash": "sha256-CqxISTy1gsc90HgHpPxqBJBCwPTNnDjd6B9OZ9p2JLk=",
+        "lastModified": 1797203471,
+        "narHash": "sha256-GZmYJ/tamN8/SAzl9L7MqI0PH4JE8uDwVL8UCeZ/XNw=",
         "owner": "nvim-tree",
         "repo": "nvim-web-devicons",
-        "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
+        "rev": "f7a6f1276208888ccea56ffb0f28cf4262b6b3ba",
         "type": "github"
       },
       "original": {
@@ -227,11 +227,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1797033047,
-        "narHash": "sha256-StKOCnVWl3HBsiMtV/hbOJ8GONtBz0dZT7ueoyBGZzI=",
+        "lastModified": 1797169401,
+        "narHash": "sha256-9FtInUldIIDxXCew22dyiQU8aRH5y5e2XRvgSeuUorU=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "679e0746bcc04d523235fe5c3af5a11bd5edf75d",
+        "rev": "6b6f65de414c5e5962ce4f68e2a73bb4affcf334",
         "type": "github"
       },
       "original": {
@@ -259,11 +259,11 @@
     "oil": {
       "flake": false,
       "locked": {
-        "lastModified": 1796850749,
-        "narHash": "sha256-n79GT75jLLSuobucmVujJoRGbmU4VDtIkafZdnYIPAw=",
+        "lastModified": 1797176763,
+        "narHash": "sha256-gMpaCIHSw2XdoQCotsq7i4U0U6yad+rEQdy5EzDx0Jo=",
         "owner": "stevearc",
         "repo": "oil.nvim",
-        "rev": "a4f13bead0adbae0744ed8b9920144c9852e8a0f",
+        "rev": "4111fbea7a68b1f64527f3e531f78be895b286ee",
         "type": "github"
       },
       "original": {
