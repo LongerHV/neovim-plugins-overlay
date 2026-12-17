@@ -227,11 +227,11 @@
     "nvim-lspconfig": {
       "flake": false,
       "locked": {
-        "lastModified": 1797377396,
-        "narHash": "sha256-LOWZCtiFWZ9LUUd67OxDZC9BMoboVLUYqhLLLO5EkBI=",
+        "lastModified": 1797472888,
+        "narHash": "sha256-7IMGECXlBc6icomhfLHE7F5yf/faQCVDVwqWwcHxWQI=",
         "owner": "neovim",
         "repo": "nvim-lspconfig",
-        "rev": "4a70d93bc331b7f6625072a3a688b3c2fffe0189",
+        "rev": "6658acf2ccc5234cc779207df69e0c82abb6b5f4",
         "type": "github"
       },
       "original": {
