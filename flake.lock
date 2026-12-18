@@ -179,11 +179,11 @@
     "mini": {
       "flake": false,
       "locked": {
-        "lastModified": 1797349117,
-        "narHash": "sha256-3OSW38b8osX9r4ELkd2H21FFx9i4zfe2GznRpfzshQc=",
+        "lastModified": 1797511579,
+        "narHash": "sha256-gNo7kIfRKtPPrehBPpp+7AV4pojbH+CgcQ0o400aEHk=",
         "owner": "echasnovski",
         "repo": "mini.nvim",
-        "rev": "40384662369322a4f7dfa9323f91e8b0b17b33f0",
+        "rev": "f611abdd2ce4fc5851ff971b914848c98054fe46",
         "type": "github"
       },
       "original": {
