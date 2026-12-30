@@ -179,11 +179,11 @@
     "mini": {
       "flake": false,
       "locked": {
-        "lastModified": 1798477844,
-        "narHash": "sha256-W79HD7fx8ICBSUtoPwlKIOQowuWY0swhQBY4mU27vCI=",
+        "lastModified": 1798563301,
+        "narHash": "sha256-Kx6Vjexr2JRe6cWM+9kHi0D5tlUA+4hOPOLJV5xN07o=",
         "owner": "echasnovski",
         "repo": "mini.nvim",
-        "rev": "f04658187acbcb5f43adda6660ae0cb34b3a02fa",
+        "rev": "d5b9f1220858198d38b4d34c985aef086ac3e3c8",
         "type": "github"
       },
       "original": {
@@ -316,11 +316,11 @@
     "schemastore": {
       "flake": false,
       "locked": {
-        "lastModified": 1798520516,
-        "narHash": "sha256-dFQOrcoSkbosEhXWwgqH9JM4xPhWxcoD+lUMBNjKdpQ=",
+        "lastModified": 1798563644,
+        "narHash": "sha256-kNfCU+jJdMeT05DykJtmEGTedycIH/wbcsnfN0/MSZM=",
         "owner": "b0o",
         "repo": "SchemaStore.nvim",
-        "rev": "a3f6efeeab25a8123f7fb1f09af0caefdfefa8f9",
+        "rev": "9653e27aa10ea31111e265f17702a9ccc8db7a0e",
         "type": "github"
       },
       "original": {
